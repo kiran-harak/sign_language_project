@@ -1,1 +1,0 @@
-"""ISL Sign Language Translation package."""
